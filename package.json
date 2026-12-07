@@ -22,7 +22,7 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@electron/packager": "^20.3.0",
+    "@electron/packager": "^20.3.1",
     "electron": "^44.7.2"
   }
 }
